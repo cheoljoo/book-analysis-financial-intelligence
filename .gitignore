@@ -1,0 +1,6 @@
+__pycache__/
+reports/
+judgments/
+.venv/
+.env
+uv.lock

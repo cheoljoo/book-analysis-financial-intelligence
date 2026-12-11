@@ -1,0 +1,6 @@
+[project]
+name = "book-analysis-financial-intelligence"
+version = "0.1.0"
+description = "책 Financial Intelligence 의 점검 항목을 상장사에 적용하는 리포트"
+requires-python = ">=3.11"
+dependencies = ["yfinance"]
